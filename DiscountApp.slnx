@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DiscountApp.Tests/DiscountApp.Tests.csproj" />
+  <Project Path="DiscountApp/DiscountApp.csproj" Id="9356951a-214a-4184-8ffc-ca45d5721c80" />
+</Solution>
